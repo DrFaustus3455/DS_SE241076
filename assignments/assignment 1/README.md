@@ -3,11 +3,14 @@
 ## How to run
 
 '''
-pip install pandas
-py clean_orders.py
-py test_orders.py
+pip install pandas;
+
+py clean_orders.py;
+
+py test_orders.py;
+
 '''
-Run both commands from this assignment folder. The cleaner reads 'data/raw/orders.csv', writes 'data/processed/orders_clean.csv' and 'data/processed/issue_report.csv', and reports the raw file's SHA-256 hash.
+Run both commands from this assignment folder. The cleaner reads 'data/raw/orders.csv', writes 'data/processed/orders_clean.csv' and 'data/processed/issue_report.csv'.
 
 ## Files
 
