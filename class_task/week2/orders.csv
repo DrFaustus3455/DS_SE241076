@@ -119,7 +119,7 @@ order_id,customer_id,customer_ref,city,category,quantity,unit_price,order_date,s
 1118,C031,C031,KHI,Fashion,1,1650,2026-04-17,completed,
 1119,C057,C057,Lahore,Electronics,1,5600,2026-06-01,completed,
 1120,C053,C053,Karachi,Grocery,4,350,2026-06-01,completed,
-1121,C059,C059,Karachi,Fashion,1,1250,2026-06-10,completed,,unexpected
+1121,C059,C059,Karachi,Fashion,1,1250,2026-06-10,completed,unexpected
 1122,C058,C058,Islamabad,Electronics,1,7300,2026-03-25,completed,call before delivery
 1123,C011,C011,Karachi,Home,3,3550,2026-04-18,completed,
 1124,C004,C004,Karachi,Grocery,1,1200,2026-03-01,completed,

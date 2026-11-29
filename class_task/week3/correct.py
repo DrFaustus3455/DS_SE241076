@@ -1,5 +1,7 @@
 import pandas as pd
-df = pd.read_csv('sales.csv')
+from pathlib import Path
+
+df = pd.read_csv(Path(__file__).with_name('sales.csv'))
 df['revenue'] = df['quantity'] * df['unit_price']
 top_rev_cat = df.groupby('category')['revenue'].sum().idxmax()
 print(top_rev_cat)
