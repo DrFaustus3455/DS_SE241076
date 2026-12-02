@@ -88,7 +88,7 @@ ax.set_ylabel("Final score (out of 100)")
 ax.figure.tight_layout()
 
 ax.figure.savefig(
-    "final_scores_by_section.png",
+    Path(__file__).with_name("final_scores_by_section.png"),
     dpi=300,
     bbox_inches="tight"
 )
