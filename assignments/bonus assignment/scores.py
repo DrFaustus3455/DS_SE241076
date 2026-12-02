@@ -92,7 +92,7 @@ ax.figure.savefig(
     dpi=300,
     bbox_inches="tight"
 )
-mat.show() #uncomment this if u have to see every graph while running 
+#mat.show() #uncomment this if u have to see every graph while running 
 
 # Finding: Each section contains 120 students. 
 # The median final score is 51 for Section A, 50.5 for Section B, and 53 for Section C. 
@@ -116,7 +116,7 @@ mat.savefig(
     dpi=300,
     bbox_inches="tight"
 )
-mat.show() #uncomment this if u have to see every graph while running 
+#mat.show() #uncomment this if u have to see every graph while running 
 
 # Finding: The overall Pearson correlation is approximately "0.371", 
 # indicating a modest positive linear relationship between study hours and final scores. 
@@ -161,7 +161,7 @@ mat.savefig(
     dpi=300,
     bbox_inches="tight"
 )
-mat.show() #uncomment this if u have to see every graph while running 
+#mat.show() #uncomment this if u have to see every graph while running 
 
 mat.figure(figsize=(8, 5))
 mat.hist(df["final_score"], bins=18, edgecolor="black")
@@ -174,4 +174,4 @@ mat.savefig(
     dpi=300,
     bbox_inches="tight"
 )
-mat.show() #uncomment this if u have to see every graph while running 
+#mat.show() #uncomment this if u have to see every graph while running 
