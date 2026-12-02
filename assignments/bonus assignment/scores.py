@@ -92,8 +92,7 @@ ax.figure.savefig(
     dpi=300,
     bbox_inches="tight"
 )
-
-mat.show()
+#mat.show() //uncomment this if u have to see every graph while running 
 
 # Finding: Each section contains 120 students. 
 # The median final score is 51 for Section A, 50.5 for Section B, and 53 for Section C. 
@@ -112,7 +111,12 @@ mat.title("Students reporting more study time tend to have higher final scores")
 mat.xlabel("Study hours per week")
 mat.ylabel("Final score (out of 100)")
 mat.tight_layout()
-mat.show()
+mat.savefig(
+    Path(__file__).with_name("study_hours_vs_final_score.png"),
+    dpi=300,
+    bbox_inches="tight"
+)
+#mat.show() //uncomment this if u have to see every graph while running 
 
 # Finding: The overall Pearson correlation is approximately "0.371", 
 # indicating a modest positive linear relationship between study hours and final scores. 
@@ -152,7 +156,12 @@ mat.title("Study-score correlation across attendance bands")
 mat.xlabel("Attendance band")
 mat.ylabel("Pearson correlation")
 mat.tight_layout()
-mat.show()
+mat.savefig(
+    Path(__file__).with_name("correlation_by_attendance.png"),
+    dpi=300,
+    bbox_inches="tight"
+)
+#mat.show() //uncomment this if u have to see every graph while running 
 
 mat.figure(figsize=(8, 5))
 mat.hist(df["final_score"], bins=18, edgecolor="black")
@@ -160,4 +169,9 @@ mat.title("Final scores cluster around the low-50s, with a few unusual values")
 mat.xlabel("Final score (out of 100)")
 mat.ylabel("Number of students")
 mat.tight_layout()
-mat.show()
+mat.savefig(
+    Path(__file__).with_name("final_score_histogram.png"),
+    dpi=300,
+    bbox_inches="tight"
+)
+#mat.show() //uncomment this if u have to see every graph while running 
