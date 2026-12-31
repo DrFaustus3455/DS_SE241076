@@ -1,0 +1,9 @@
+
+Findings:
+1. Grocery contributes 31.5% of delivered revenue (5,625,515.50); prioritise reviewing stock availability for this category.
+2. 2026-01 is the strongest revenue month (1,882,195.00); inspect order patterns before planning future inventory.
+3. Karachi–Regular generates 5,870,938.00, the largest city/segment total; compare group sizes and revenue per customer before targeting promotions.
+
+Limitations
+1. The database represents one shop and one year of generated course data, so these observed patterns cannot establish future demand or broad market trends.
+2. Revenue is not profit: the dataset has no product cost, advertising cost or refund amount information, so high revenue does not prove high profitability.
